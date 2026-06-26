@@ -1,0 +1,13 @@
+build/
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+.vscode/
+compile_commands.json
